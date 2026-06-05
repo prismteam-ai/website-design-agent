@@ -19,3 +19,6 @@ Validate whether an AI agent can generate a design close to the current final Fi
 - Document similarity observations for each snapshot iteration.
 - Demonstrate whether earlier snapshots contain sufficient information for the agent to reconstruct the final design.
 - Provide a recommendation to either continue investing in the approach or discontinue it based on the results.
+
+## Reference
+[Soofi XYZ Team Kit](https://github.com/soofi-xyz/soofi-xyz-team-kit)
